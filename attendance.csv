@@ -1,0 +1,17 @@
+student_id,session,status
+S001,1,Present
+S001,2,Absent
+S001,3,Absent
+S001,4,Present
+S002,1,Absent
+S002,2,Absent
+S002,3,Absent
+S002,4,Absent
+S003,1,Present
+S003,2,Present
+S003,3,Present
+S003,4,Present
+S004,1,Present
+S004,2,Absent
+S004,3,Present
+S004,4,Present
